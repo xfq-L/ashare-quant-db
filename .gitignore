@@ -1,0 +1,27 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 日志
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# 各种数据文件（csv 等）
+*.csv
+*.xlsx
+*.parquet
+data/
